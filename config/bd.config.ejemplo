@@ -1,0 +1,5 @@
+# Configuracion de la conexion a PostgreSQL (una linea clave=valor)
+# Copie este archivo como bd.config (en esta misma carpeta) y ponga su contraseña.
+url=jdbc:postgresql://localhost:5432/tienda
+usuario=postgres
+clave=CAMBIAR_AQUI
