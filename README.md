@@ -336,6 +336,6 @@ Hay 111 pruebas JUnit 5. Incluyen los casos con la **estructura vacía** y con *
   - *Tildes o «ñ» mal escritas en los mensajes*: compile con `-encoding UTF-8`.
   - *`ClassNotFoundException: org.postgresql.Driver`*: falta `lib/postgresql-42.7.4.jar` en el `-cp` al ejecutar.
 - **Documentación:** la carpeta `docs/` tiene los diagramas, la descripción del caso de uso y los casos de prueba.
-- **Presentación:** consulta [la presentación del proyecto](docs/presentacion/Presentacion_Equipo3.pptx) para ver un resumen visual de sus objetivos, funcionalidades y resultados.
+- **Presentación e informe:** consulta [la presentación del proyecto](docs/presentacion/Presentacion_Equipo3.pptx) para ver un resumen visual de sus objetivos, funcionalidades y resultados, y consulta [el informe de Ingeniería de Software](docs/diagramas/Informe_Ingenieria_Software_Equipo3.docx) para revisar la documentación técnica del proyecto.
 
 ---
