@@ -270,7 +270,7 @@ El análisis y el diseño se hicieron siguiendo el proceso **RUP**, con el CASE 
 | Secuencia: Registrar venta | [03_secuencia_registrar_venta.png](docs/diagramas/img/03_secuencia_registrar_venta.png) |
 | Secuencia: Deshacer último cambio | [04_secuencia_deshacer_ultimo_cambio.png](docs/diagramas/img/04_secuencia_deshacer_ultimo_cambio.png) |
 | Secuencia: Guardar cambios | [05_secuencia_guardar_cambios.png](docs/diagramas/img/05_secuencia_guardar_cambios.png) |
-| Entidad-relación | [06_entidad_relacion.png](docs/diagramas/img/06_entidad_relacion.png) |
+| Entidad-relación | [06_entidad_relacion.png](docs/diagramas/img/06_entidad_relacion.jpg) |
 | Modelo físico para PostgreSQL | [07_modelo_fisico_postgresql.png](docs/diagramas/img/07_modelo_fisico_postgresql.png) |
 
 ![Diagrama de casos de uso](docs/diagramas/img/01_diagrama_casos_de_uso.png)
