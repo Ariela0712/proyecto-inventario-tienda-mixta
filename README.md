@@ -4,6 +4,14 @@ Aplicación de escritorio en **Java (Swing)** para llevar el catálogo de produc
 
 Proyecto de curso del **Equipo 3**, asignatura Ingeniería de Software II.
 
+### Integrantes del equipo
+
+- Ariela Ivón Corrales Rodríguez
+- Mélany Fernández Díaz
+- Miriam Elena Pérez Hernández
+- Julio César León Gato
+- Ronal Hernández Castillo
+
 ## Contenido
 
 1. [Sobre el proyecto](#1-sobre-el-proyecto)
@@ -16,7 +24,6 @@ Proyecto de curso del **Equipo 3**, asignatura Ingeniería de Software II.
 8. [Base de datos](#8-base-de-datos)
 9. [Pruebas](#9-pruebas)
 10. [Ayuda](#10-ayuda)
-11. [Integrantes del equipo](#11-integrantes-del-equipo)
 
 ---
 
@@ -333,13 +340,3 @@ Hay 111 pruebas JUnit 5. Incluyen los casos con la **estructura vacía** y con *
 - **Documentación:** la carpeta `docs/` tiene los diagramas, la descripción del caso de uso y los casos de prueba.
 
 ---
-
-## 11. Integrantes del equipo
-
-Equipo 3:
-
--Ariela Ivón Corrales Rodríguez
--Mélany Fernández Díaz
--Miriam Elena Pérez Hernández
--Julio César León Gato
--Ronal Hernández Castillo
