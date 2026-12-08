@@ -1,4 +1,4 @@
-# Control de inventario de una tienda mixta
+ # Control de inventario de una tienda mixta
 
 Aplicación de escritorio en **Java (Swing)** para llevar el catálogo de productos y los movimientos de inventario (entradas, ventas y ajustes) de una tienda mixta. Los datos se guardan en **PostgreSQL** mediante JDBC, y en memoria el catálogo se mantiene en una **lista enlazada propia**, sin usar las colecciones de `java.util`.
 
@@ -23,7 +23,8 @@ Proyecto de curso del **Equipo 3**, asignatura Ingeniería de Software II.
 7. [Ingeniería de software: diagramas](#7-ingeniería-de-software-diagramas)
 8. [Base de datos](#8-base-de-datos)
 9. [Pruebas](#9-pruebas)
-10. [Ayuda](#10-ayuda)
+10. [Declaración sobre el uso de Inteligencia Artificial](#10-declaración-sobre-el-uso-de-inteligencia-artificial)
+11. [Ayuda](#11-ayuda)
 
 ## 1. Sobre el proyecto
 
@@ -328,7 +329,13 @@ Hay 111 pruebas JUnit 5. Incluyen los casos con la **estructura vacía** y con *
 
 ---
 
-## 10. Ayuda
+## 10. Declaración sobre el uso de Inteligencia Artificial
+
+Para este programa se utilizó Inteligencia Artificial para revisar el código, como apoyo en la realización de los casos de prueba y la construcción de la interfaz VentanaPrincipal y en la revisión y mejora de este README.
+
+---
+
+## 11. Ayuda
 
 - **Problemas frecuentes:**
   - *«No se pudo conectar con la base de datos»*: compruebe que PostgreSQL está en marcha, que existe la base `tienda` y que los datos de `config/bd.config` son correctos.
