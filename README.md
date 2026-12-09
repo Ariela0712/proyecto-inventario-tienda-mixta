@@ -269,7 +269,7 @@ El análisis y el diseño se hicieron siguiendo el proceso **RUP**, con el CASE 
 | Secuencia: Registrar venta | [03_secuencia_registrar_venta.png](docs/diagramas/img/03_secuencia_registrar_venta.png) |
 | Secuencia: Deshacer último cambio | [04_secuencia_deshacer_ultimo_cambio.png](docs/diagramas/img/04_secuencia_deshacer_ultimo_cambio.png) |
 | Secuencia: Guardar cambios | [05_secuencia_guardar_cambios.png](docs/diagramas/img/05_secuencia_guardar_cambios.png) |
-| Entidad-relación | [06_entidad_relacion.png](docs/diagramas/img/06_entidad_relacion.jng) |
+| Entidad-relación | [06_entidad_relacion.png](docs/diagramas/img/06_entidad_relacion.png) |
 | Modelo físico para PostgreSQL | [07_modelo_fisico_postgresql.png](docs/diagramas/img/07_modelo_fisico_postgresql.png) |
 
 ![Diagrama de casos de uso](docs/diagramas/img/01_diagrama_casos_de_uso.png)
@@ -343,6 +343,6 @@ Para este programa se utilizó Inteligencia Artificial para revisar el código, 
   - *Tildes o «ñ» mal escritas en los mensajes*: compile con `-encoding UTF-8`.
   - *`ClassNotFoundException: org.postgresql.Driver`*: falta `lib/postgresql-42.7.4.jar` en el `-cp` al ejecutar.
 - **Documentación:** la carpeta `docs/` tiene los diagramas, la descripción del caso de uso y los casos de prueba.
-- **Presentación e informe:** consulta [la presentación del proyecto](docs/presentacion/Presentacion_Equipo3.pptx) para ver un resumen visual de sus objetivos, funcionalidades y resultados, y consulta [el informe de Ingeniería de Software](docs/diagramas/Informe_Ingenieria_Software_Equipo3.docx) para revisar la documentación técnica del proyecto.
+- **Presentación e informe:** consulta [la presentación del proyecto](docs/presentacion/Presentacion_Equipo3.pptx) para ver un resumen visual de sus objetivos, funcionalidades y resultados, y consulta [el informe de Ingeniería de Software](docs/diagramas/Informe_Ingenieria_Software_Equipo3.pdf) para revisar la documentación técnica del proyecto.
 
 ---
