@@ -19,9 +19,9 @@ Proyecto de curso del **Equipo 3**, asignatura Ingeniería de Software II.
 3. [Cómo comenzar](#3-cómo-comenzar)
 4. [Uso de la aplicación](#4-uso-de-la-aplicación)
 5. [Estructura del proyecto y capas](#5-estructura-del-proyecto-y-capas)
-6. [Estructuras de datos](#6-estructuras-de-datos)
-7. [Ingeniería de software: diagramas](#7-ingeniería-de-software-diagramas)
-8. [Base de datos](#8-base-de-datos)
+6. [Ingeniería de software: diagramas](#6-ingeniería-de-software-diagramas)
+7. [Base de datos](#7-base-de-datos)
+8. [Estructuras de datos](#8-estructuras-de-datos)
 9. [Pruebas](#9-pruebas)
 10. [Declaración sobre el uso de Inteligencia Artificial](#10-declaración-sobre-el-uso-de-inteligencia-artificial)
 11. [Ayuda](#11-ayuda)
@@ -232,30 +232,7 @@ Cada capa es un paquete y solo conoce a las capas de abajo. Así se puede cambia
 
 ---
 
-## 6. Estructuras de datos
-
-Las dos estructuras están programadas con clases propias, a partir de nodos y referencias (`Node<E>`).
-
-**Lista enlazada simple ordenada (`ListaProductos`):** guarda el catálogo en memoria, ordenado de forma ascendente por código. El orden se decide comparando los códigos lexicográficamente (`compareTo`).
-
-| Operación | Cómo funciona |
-|---|---|
-| Insertar | Recorre la lista hasta la posición que corresponde al código y enlaza el nuevo nodo ahí. |
-| Buscar | Es **recursiva** y aprovecha el orden: se detiene en cuanto encuentra un código mayor que el buscado. |
-| Eliminar | Desenlaza el nodo del código indicado (al descontinuar un producto). |
-| Actualizar existencia | Suma una cantidad positiva (entrada) o negativa (venta) e impide que la existencia quede negativa. |
-| Bajo el mínimo / valor del inventario | Recorren la lista. El valor del inventario se calcula de forma recursiva, a precio de costo y de venta. |
-
-**Pila de cambios pendientes (`LinkedStack`, interfaz `IStack`):** cada venta, entrada o ajuste se aplica en la lista y se apila como cambio sin guardar.
-
-- **Deshacer** saca el último cambio, en orden LIFO (el último que entra es el primero que sale), y devuelve la existencia a su valor anterior.
-- **Guardar** graba todos los cambios, del más antiguo al más reciente, en una sola transacción. Si algo falla se hace `rollback` y los cambios siguen pendientes.
-
-Las operaciones del catálogo (registrar producto, precios, stock mínimo, descontinuar, proveedores) se guardan en la base de datos al momento. Para descontinuar hay que guardar o deshacer antes los cambios pendientes.
-
----
-
-## 7. Ingeniería de software: diagramas
+## 6. Ingeniería de software: diagramas
 
 El análisis y el diseño se hicieron siguiendo el proceso **RUP**, con el CASE **Enterprise Architect**. Como caso de uso principal se eligió **Registrar venta**, y sus diagramas siguen el flujo a través de las capas de interfaz, servicio, estructuras de datos, acceso a datos y modelo.
 
@@ -277,7 +254,7 @@ El análisis y el diseño se hicieron siguiendo el proceso **RUP**, con el CASE 
 
 ---
 
-## 8. Base de datos
+## 7. Base de datos
 
 La base `tienda` tiene cuatro tablas, normalizadas hasta la tercera forma normal: `producto`, `proveedor`, `usuario` y `movimiento`. Cada movimiento referencia al producto, al usuario que lo hizo y, si es una entrada, al proveedor. Las reglas del negocio que se pueden expresar en la base están como restricciones `CHECK`, claves primarias y claves foráneas: precio de venta mayor que el de costo, existencia no negativa, tipos válidos, proveedor obligatorio solo en las entradas, etc.
 
@@ -286,6 +263,29 @@ La base `tienda` tiene cuatro tablas, normalizadas hasta la tercera forma normal
 | `sql/01_crear_tablas.sql` | Creación de las tablas con sus restricciones de integridad |
 | `sql/02_datos_prueba.sql` | Datos de prueba que reproducen el ejemplo del enunciado |
 | `sql/03_consultas.sql` | 8 consultas con su resultado esperado: productos bajo el mínimo, valor del inventario, productos de una categoría, historial de un producto, entradas por proveedor, existencias, productos descontinuados y verificación del ejemplo |
+
+---
+
+## 8. Estructuras de datos
+
+Las dos estructuras están programadas con clases propias, a partir de nodos y referencias (`Node<E>`).
+
+**Lista enlazada simple ordenada (`ListaProductos`):** guarda el catálogo en memoria, ordenado de forma ascendente por código. El orden se decide comparando los códigos lexicográficamente (`compareTo`).
+
+| Operación | Cómo funciona |
+|---|---|
+| Insertar | Recorre la lista hasta la posición que corresponde al código y enlaza el nuevo nodo ahí. |
+| Buscar | Es **recursiva** y aprovecha el orden: se detiene en cuanto encuentra un código mayor que el buscado. |
+| Eliminar | Desenlaza el nodo del código indicado (al descontinuar un producto). |
+| Actualizar existencia | Suma una cantidad positiva (entrada) o negativa (venta) e impide que la existencia quede negativa. |
+| Bajo el mínimo / valor del inventario | Recorren la lista. El valor del inventario se calcula de forma recursiva, a precio de costo y de venta. |
+
+**Pila de cambios pendientes (`LinkedStack`, interfaz `IStack`):** cada venta, entrada o ajuste se aplica en la lista y se apila como cambio sin guardar.
+
+- **Deshacer** saca el último cambio, en orden LIFO (el último que entra es el primero que sale), y devuelve la existencia a su valor anterior.
+- **Guardar** graba todos los cambios, del más antiguo al más reciente, en una sola transacción. Si algo falla se hace `rollback` y los cambios siguen pendientes.
+
+Las operaciones del catálogo (registrar producto, precios, stock mínimo, descontinuar, proveedores) se guardan en la base de datos al momento. Para descontinuar hay que guardar o deshacer antes los cambios pendientes.
 
 ---
 
