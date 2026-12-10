@@ -211,7 +211,8 @@ Para reproducir el ejemplo del enunciado:
 ├─ config/
 │   └─ bd.config.ejemplo  plantilla de la conexión (copiar como bd.config)
 ├─ docs/
-│   ├─ diagramas/         modelo de Enterprise Architect, imágenes y descripción del CU
+│   ├─ diagramas/         modelo de Enterprise Architect, imágenes, informe de Ingeniería de Software y descripción del CU
+│   ├─ presentacion/      archivo de la presentación del proyecto, Presentacion_Equipo3.pptx
 │   └─ pruebas/           documento de casos de prueba de Registrar venta
 ├─ lib/                   driver de PostgreSQL y JUnit
 └─ .vscode/               configuración del proyecto para VS Code
